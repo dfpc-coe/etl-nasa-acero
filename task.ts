@@ -274,7 +274,7 @@ export default class Task extends ETL {
             }
 
             if (env.DEBUG) {
-                console.log(`ok - ${req.params.webhookid}: headers ${JSON.stringify(req.headers, null, 2)}`);
+                console.log(`ok - ${req.params.webhookid}: headers ${JSON.stringify({ ...req.headers, authorization: undefined, 'x-webhook-secret': undefined, cookie: undefined }, null, 2)}`);
             }
 
             const body: Static<typeof Acero> = req.body;

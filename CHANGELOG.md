@@ -10,11 +10,17 @@
 
 ## Version History
 
+### Pending Release
+
+### v1.13.0 - 2026-12-25
+
+- :bug: `DEBUG` logged the webhook secret along with the request headers - the `Authorization`, `X-Webhook-Secret` & `Cookie` headers are no longer logged
+- :arrow_up: Update `@tak-ps/node-safeurl` to v1.11.0 - guards the connect address against DNS rebinding and drops credential headers on a cross-origin redirect
+- :rocket: Pass the tag name to the release workflow through the environment & add a `.dockerignore`
+
 ### v1.12.0
 
 - :arrow_up: Update Core Dependencies
-
-### Pending Release
 
 ### v1.11.0 - 2026-11-17
 
@@ -82,4 +88,3 @@
 ### v1.0.0
 
 - :rocket: Initial Approach
-
