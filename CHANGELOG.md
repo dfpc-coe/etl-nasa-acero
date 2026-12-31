@@ -12,6 +12,10 @@
 
 ### Pending Release
 
+### v1.14.0 - 2026-12-31
+
+- :arrow_up: Replace `egm96-universal` with the geoid lookup in `@tak-ps/node-cot` for the MSL altitude in the callsign
+
 ### v1.13.0 - 2026-12-25
 
 - :bug: `DEBUG` logged the webhook secret along with the request headers - the `Authorization`, `X-Webhook-Secret` & `Cookie` headers are no longer logged

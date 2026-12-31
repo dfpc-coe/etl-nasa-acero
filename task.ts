@@ -1,7 +1,7 @@
 import { createHash, timingSafeEqual } from 'node:crypto';
 import type { TSchema, Static } from '@sinclair/typebox';
 import { Type } from '@sinclair/typebox';
-import { ellipsoidToEgm96 } from 'egm96-universal';
+import { haeToMsl } from '@tak-ps/node-cot/geoid';
 import type { Event } from '@tak-ps/etl';
 import ETL, { Feature, SchemaType, handler as internal, local, DataFlowType, InvocationType } from '@tak-ps/etl';
 import type Schema from '@openaddresses/batch-schema';
@@ -140,7 +140,7 @@ function mslFeet(coordinates: number[]): number | undefined {
     const [lon, lat, hae] = coordinates;
     if (hae === undefined) return undefined;
 
-    return Math.round(ellipsoidToEgm96(lat, lon, hae) * FEET_PER_METER);
+    return Math.round(haeToMsl(lon, lat, hae) * FEET_PER_METER);
 }
 
 function telemetryFeature(

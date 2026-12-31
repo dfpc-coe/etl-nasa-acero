@@ -22,6 +22,6 @@
         "@openaddresses/batch-schema": "^10.31.0",
         "@sinclair/typebox": "^0.34.52",
         "@tak-ps/etl": "^11.5.1",
-        "egm96-universal": "^1.1.1"
+        "@tak-ps/node-cot": "^14.71.0"
     }
 }
